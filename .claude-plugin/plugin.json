@@ -1,0 +1,8 @@
+{
+  "name": "stripe-skill",
+  "description": "Claude Code skill for Stripe — Checkout, webhooks, subscriptions, and payments.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Zach"
+  }
+}
